@@ -79,6 +79,6 @@ Regnskabet for det sidste regnskabsår kan findes [her](download/regnskab.pdf)
 
 ## Kontakt
 
-Eventuelle henvendelse bedes primært sendt til [post@grundejerforeningenpomosa.dk](mailto:post@grundejerforeningenpomosa.dk). Alternativt kan formanden kontaktes på telefon 91 53 24 29 mellem 17:00-20:00 på hverdage, men vær opmærksom på at foreningens love og deklarationer kan findes under Dokumenter i menuen.
+Eventuelle henvendelse bedes primært sendt til [grundejerforeningenpomosa@gmail.com](mailto:grundejerforeningenpomosa@gmail.com). Alternativt kan formanden kontaktes på telefon 91 53 24 29 mellem 17:00-20:00 på hverdage, men vær opmærksom på at foreningens love og deklarationer kan findes under Dokumenter i menuen.
 
 
